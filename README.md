@@ -113,21 +113,6 @@ lista `arsenal` da `Batalha`. O menu é montado automaticamente, sem `switch`.
 
 ---
 
-## 💻 Como abrir e executar no IntelliJ IDEA
-
-1. Extraia o `.zip` e, no IntelliJ, vá em **File → Open** e selecione a pasta `MissaoOrion`.
-2. Se pedir, configure o **JDK 17 ou superior** (File → Project Structure → SDK).
-3. Abra `src/br/com/missaoorion/Main.java` e clique no ▶ verde (ou `Shift + F10`).
-   Também já existe uma configuração de execução pronta chamada **"Missão Órion"**.
-4. Jogue pelo console na parte de baixo da tela.
-
-**Dicas:**
-- Se as cores aparecerem como códigos estranhos (ex: `[31m`), adicione em
-  *Run → Edit Configurations → VM options*: `-DsemCores=true`
-- Para tirar o efeito de "digitação" do texto: `-DsemAnimacao=true`
-
----
-
 ## 📁 Estrutura
 
 ```
